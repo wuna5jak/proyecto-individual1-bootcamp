@@ -64,7 +64,7 @@ It returns the finished dictionary.
  
 ## 💭 Self-reflection
  
-- I would explore **more elegant solutions** than my function-by-function approach (for example `Counter` or dictionary comprehensions).
+- I would explore **more elegant solutions** than my function-by-function approach.
 - I chose to go **old school**: a `.py` file launched from the terminal.
 - I struggled with the **second exercise** because I misread it at first and thought I had to count words.
 - I still struggle with **dictionaries**. I understand the idea of *key → value*, but I'm not yet confident connecting them or reading and writing data with Python syntax.
@@ -141,7 +141,7 @@ Devuelve el diccionario terminado.
  
 ## 💭 Autorreflexión
  
-- Exploraría **soluciones más elegantes** que mi enfoque función por función (por ejemplo `Counter` o diccionarios por comprensión).
+- Exploraría **soluciones más elegantes** que mi enfoque función por función.
 - Elegí ir **a la antigua**: un archivo `.py` ejecutado desde la terminal.
 - Me costó el **segundo ejercicio** porque lo entendí mal al principio y pensé que tenía que contar palabras.
 - Los **diccionarios** todavía me cuestan. Entiendo la idea de *clave → valor*, pero aún no me siento segura conectándolos ni leyendo y escribiendo datos con la sintaxis de Python.
