@@ -70,11 +70,8 @@ It returns the finished dictionary.
 - I still struggle with **dictionaries**. I understand the idea of *key → value*, but I'm not yet confident connecting them or reading and writing data with Python syntax.
 - **My method:** I build the logic in my head first, and when I can't express it in code, I turn to AI. I also use it to check whether something exists in Python (for example, *"can I remove several signs with `.replace()`?"*).
 - I tend to think about the local problem **and** how the solution could be reused in future problems.
-<br>
----
----
- 
-<br>
+
+
 # 🇪🇸 Proyecto 07: Analizador básico de sentimiento y frecuencia en reseñas
  
 > **Objetivo de negocio:** Medir la satisfacción general de los clientes a partir de reseñas escritas y detectar las palabras que más se repiten.
